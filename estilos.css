@@ -1,0 +1,585 @@
+@import url('https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap');
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: "Play", sans-serif;
+    text-decoration: none;
+}
+
+:root{
+    --main: #f49f10;
+    --secundary: #3a5a40;
+    --med: #c2ebe9;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5em 1em 0.5em 1em;
+    align-content: center;
+    position:relative;
+
+
+}
+nav{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    background-color: var(--main);
+    gap: 1em;
+    padding: 1em;
+    right: -125px;
+    border-radius: 5px 0 0 5px;
+    top: 12vh;
+    transition: 0.5s;
+}
+nav a {
+    color: var(--secundary);
+}
+
+#hamburguesa:hover + nav{
+right: 0;
+}
+
+#logo{
+    width: 50px;
+    border-radius: 50px;
+}
+#hamburguesa img{
+    height: 40px;
+}
+
+#hero{
+    background-image: url(img/hero.avif);
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position:bottom;
+    height: 70vh;    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+     overflow-x: hidden;
+}
+
+#hero h1{
+    color: var(--main);
+    font-size: 2em;
+    text-align: center;    
+    margin: 0;
+}
+
+#hero p{
+    display: none;
+}
+
+#sub{
+    background-color: var(--main);
+    border-radius: 30px;
+    text-align: center;
+    margin: auto;
+    padding: 4em 0;
+    max-width: 400px;
+    margin-top: 3em;
+}
+
+#sub input{
+    padding: 1em;
+}
+
+#sub button{
+padding: 1em;
+}
+
+#sub button, #noticias a, #grid a{
+    
+      transition: 0.4s;
+    border: transparent solid 3px;
+}
+
+#sub button:hover, #noticias a:hover, #grid a:hover{
+    background-color: var(--med);
+    border: var(--secundary) solid 3px;
+    color: var(--secundary);
+  
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.2em;
+    margin-top: 2em;
+}
+form input, form button{
+    width: 80%;
+    border-radius: 10px;
+    padding: 0.5em 0;
+    border: none;
+}
+form button{
+    background-color: var(--secundary);
+    color: var(--med);
+}
+#sub h2{
+    font-size: 2em;
+}
+
+#sub h3{
+font-size: 1.5em;
+}
+
+#sub h3{
+    font-weight: 200;
+}
+#hero article{
+        background-color: #3a5a4069;
+        border-radius: 5px;
+        padding: 0.5em;
+}
+
+#grid{
+    display: grid;
+    margin-top: 3em;
+    overflow-x: hidden;
+    grid-auto-rows: 55vh;
+    margin-bottom: 6em;
+
+    
+}
+#grid img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+#grid div a{
+    background-color: var(--secundary);
+    color: white;
+    border-radius: 20px;
+    padding: 0.5em 1em;
+        display: block;
+    width: fit-content;
+    margin: auto;
+    margin-top: 1em;
+    font-size: 1.2em;
+}
+
+
+/* CARD GRID */
+#grid div{
+    background-color: var(--med);
+    perspective: 500px;
+    overflow: hidden;
+    border: solid 5px var(--main);
+
+
+}
+
+
+#grid div p{
+    font-size: 1.2em;
+}
+
+.card{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: 0.3s;
+    transform-style: preserve-3d;
+    text-align: center;
+    color: white;
+
+}
+
+.card-container:hover .card{
+    transform: rotateY(180deg);
+}
+
+.card .back{
+    transform: rotateY(180deg);
+    transform-style: preserve-3d;
+    background-color: var(--main);
+}
+
+.front{
+    display: block;
+}
+
+.front article, .back article{
+    padding: 1em;
+}
+
+.front, .back{
+    position: absolute;
+    height: 100%;
+    backface-visibility: hidden;
+    align-content: center;
+    align-items: center;
+   
+}
+
+#grid div:nth-of-type(6){
+    display: none;
+}
+
+
+#grid div:nth-of-type(3){
+   background-color: var(--main);
+}
+
+#grid .textos{
+    padding: 1em;
+     background-color: #3a5a4069;
+    color: white;
+}
+
+  #grid div:nth-of-type(2){
+        
+        background-image: url(img/will-8cnVKXGF-8o-unsplash\ \(1\).jpg);
+        background-size:cover;
+        background-repeat: no-repeat;
+        background-position:right;
+    }
+ #grid div:nth-of-type(4){
+        background-image: url(img/adwitiya-pal-Sj5cJlTxQnM-unsplash.jpg);
+        background-size:cover;
+        background-repeat: no-repeat;
+        background-position:center;
+        align-content: end;
+    }
+
+    #grid div:nth-of-type(3){
+    background-image: url(img/moritz-kindler--SKRzGN47iQ-unsplash.jpg);
+        background-size:cover;
+        background-repeat: no-repeat;
+        background-position:center;
+        align-items: end;
+}
+
+#noticias{
+    margin: 1em;
+    max-width:1600px; 
+    margin: auto;
+    padding: 0.5em;
+
+}
+#noticias div article{
+   border: solid 5px var(--main);
+   border-radius: 15px;
+   padding: 1em;
+    margin-bottom: 2em;
+    text-align: center;
+    position: relative;
+    
+}
+
+#noticias div{
+    display: flex;
+    flex-direction: column;
+
+}
+
+#noticias img{
+    width: 100%;
+    border-radius: 15px;
+}
+
+#noticias a{
+    color: white;
+    background-color: var(--secundary);
+    padding: 0.5em 1em;
+    border-radius: 20px;
+    display: inline-block;
+    margin-top: 1em;
+    font-size: 1.2em;
+}
+#noticias h3{
+    font-size: 1.3em;
+}
+#noticias h2{
+    font-size: 2em;
+    text-align: center;
+    margin-bottom: 0.8em;
+}
+
+#noticias #chiqui img{
+    display: none;
+}
+
+#noticias span{
+    font-weight: 200;
+    background-color: var(--main);
+    border-radius: 0 0 10px 0;
+    padding: 0.5em;
+    letter-spacing: 0.2em;
+    position: absolute;
+    left: 0;
+    top: 0;
+
+}
+
+
+
+
+footer{
+    align-items: center;
+    background-color: var(--med);
+    padding: 1em;
+    color: var(--secundary);
+    font-weight: 800;
+}
+footer article{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+footer article a img{
+    width: 20px;
+    margin: 0.3em;
+}
+
+footer a{
+    color: var(--secundary);
+    
+}
+
+
+
+@media all and (min-width:768px){
+    #sub{
+        max-width: 700px;
+        padding: 1em 3em;
+    }
+    form{
+        flex-direction: row;
+        margin-top: 1em;
+        gap: 0.2em;
+    }
+    form input, form button{
+    width: 100%;
+    }
+    nav{
+        display: flex;
+        justify-content: space-between;
+        width: 250px;
+        top: 0;
+        right: 0;
+        flex-direction: row;
+        background: none;
+
+    }
+    nav a{
+        background-color: var(--main);
+        color: black;
+        padding: 0.5em;
+        border-radius: 30px;
+    }
+    #hamburguesa{
+        display: none;
+    }
+  
+    #hero h1{
+        font-size: 2.5em;
+    }
+    #hero{
+        height: 75vh;    
+    }
+
+    #grid div:nth-of-type(6){
+    display: block
+    }
+
+    #grid{
+         grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 55vh;
+    }
+  
+     #grid div:nth-of-type(4){
+             grid-column: span 2;
+     }
+
+     #grid div:nth-of-type(2){
+grid-row: span 2;
+background-position:-700px;
+     }
+    #grid div:nth-of-type(4) article{
+   display: block;
+}
+    #grid div:nth-of-type(2) img, #grid div:nth-of-type(4) img{
+    display: block;
+}
+
+
+#noticias div{
+flex-direction: row;
+flex-wrap: wrap;
+gap: 20px;
+justify-content: center;
+}
+
+#noticias div article{
+    flex-basis:300px;
+    margin-bottom: 0em;
+}
+
+#chiqui{
+    flex-basis:300px;
+}
+#chiqui{
+    display: flex;
+    flex-direction: column;
+}
+footer{
+    font-size: 1.2em;
+    padding: 2em 5em;
+}
+#noticias{
+    margin-bottom: 3em;
+}
+
+}
+
+
+@media all and (min-width:1200px){
+    #hero h1, #hero p{
+        text-align: left;
+    }
+    #hero article{
+        width: 60%;
+        margin-bottom: 3em;
+    }
+    
+#hero h1{
+    font-size: 4.5em;
+}
+#hero p{
+    display: block;
+    font-size: 1.5em;
+    font-weight: 700;
+    color: white;
+}
+#hero{
+    height: 80vh;
+    position: relative;
+
+}
+header{
+    padding: 1em 1.5em 1em 1.5em;
+}
+nav a{
+    font-size: 1.5em;
+position: relative;}
+    
+nav{
+    width: 400px;
+}
+
+header nav a::after{
+  content: '';
+  position: absolute;
+  top: -5px;   
+  left: -5px;
+  right: -5px;
+  bottom: -5px;
+  border-radius: 50px;
+  border: 3px solid var(--main);
+  opacity: 0;
+  transition: 0.4s;
+}
+
+header nav a:hover::after {
+  opacity: 1;
+  top: -10px; 
+  left: -10px;
+  right: -10px;
+  bottom: -10px;
+}
+
+
+#logo{
+    width: 70px;
+}
+form input, form button{
+    width: 80%;
+}
+#sub{
+    padding: 4em 0;
+    max-width: 400px;
+    position: absolute;
+    right: 200px;
+    top: 350px;
+    margin-bottom: 3em;
+}
+form{
+    flex-direction: column;
+    gap: 0.2em;
+
+}
+
+#grid{
+         grid-template-columns: repeat(4, 1fr);
+        grid-auto-rows: 55vh;
+        margin-top: 6em;
+    }
+
+#grid div:nth-of-type(2){
+    grid-row: span 2;
+    background-position:-800px;
+}
+
+
+#grid div:nth-of-type(3){
+grid-column: span 2;
+}
+#grid div:nth-of-type(4){
+        grid-column: span 1;
+    } 
+
+    #grid div .textos{
+    opacity: 0;
+    transition: 0.3s;
+}
+
+#grid div:hover .textos{
+        opacity: 1;
+        left: 40px;
+    }
+
+    #grid div p{
+    font-size: 1.5em;
+}
+
+#grid div h2{
+    font-size: 2em;
+}
+
+#noticias #chiqui img{
+    display: block;
+    
+}
+#chiqui{
+    flex-basis:auto;
+}
+
+
+#noticias span{
+    font-size: 1.5em;
+}
+
+#noticias div article{
+    flex-basis:450px;
+}
+footer{
+    padding: 2em 3em;
+}
+
+
+
+
+}
+
